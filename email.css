@@ -1,0 +1,29 @@
+*{
+    margin: 0;
+    box-sizing: border-box;
+}
+#email{
+    width: 500px;
+    height: auto;
+    border: 1px solid black;
+    margin: 50px auto;
+    padding: 30px;
+    background-color: aliceblue;
+    text-align: center;
+}
+#confidential, #topsecret{
+    width: 60%;
+    font-weight: bold;
+    font-size: 1.5em;
+    display: block;
+    margin: 20px auto;
+    padding: 10px;
+    border: 1.5px solid rgb(0, 0, 0);
+    background-color: rgba(19, 14, 14, 0.1);
+    transform: rotate(1.5deg);
+    box-shadow: 2px 2px 2px 1px gray;
+    letter-spacing: 3px; /*suggestted by gpt*/
+}
+    .blurred{
+    filter: blur(4px);
+}
